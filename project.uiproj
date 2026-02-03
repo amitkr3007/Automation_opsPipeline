@@ -1,0 +1,6 @@
+{
+  "Name": "Automation_opsPipeline",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "Main.xaml"
+}
